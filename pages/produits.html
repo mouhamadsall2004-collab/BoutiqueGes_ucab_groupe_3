@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des produits - BoutiqueGest</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BoutiqueGest UCAB</h1>
+        <p>Gestion des produits</p>
+    </header>
+
+    <main>
+        <h2>Ajouter un produit</h2>
+
+        <form id="formProduit">
+            <input type="text" id="nom" placeholder="Nom du produit" required>
+            <input type="number" id="achat" placeholder="Prix d'achat" min="0" required>
+            <input type="number" id="vente" placeholder="Prix de vente" min="0" required>
+            <input type="number" id="quantite" placeholder="Quantité en stock" min="0" required>
+
+            <button type="submit">Ajouter le produit</button>
+        </form>
+
+        <h2>Liste des produits</h2>
+
+        <table border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Nom</th>
+                    <th>Prix achat</th>
+                    <th>Prix vente</th>
+                    <th>Quantité</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="listeProduits"></tbody>
+        </table>
+
+        <p><a href="../index.html">Retour au tableau de bord</a></p>
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
