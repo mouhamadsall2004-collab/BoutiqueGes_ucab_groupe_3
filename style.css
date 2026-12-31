@@ -1,151 +1,16 @@
 
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: #f3f6f9;
-    color: #263445;
-    font-family: Arial, sans-serif;
-}
-
-header {
-    background: #12372a;
-    color: white;
-    padding: 16px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.brand img {
-    width: 45px;
-    height: 45px;
-    object-fit: contain;
-    background: white;
-    border-radius: 50%;
-    padding: 3px;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #d6b64c;
-}
-
-main {
-    max-width: 1200px;
-    margin: 35px auto;
-    padding: 0 20px;
-}
-
-h1 {
-    color: #12372a;
-    font-size: 30px;
-}
-
-h2 {
-    color: #12372a;
-    font-size: 20px;
-}
-
-.muted {
-    color: #788694;
-    margin-bottom: 25px;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 18px;
-    margin: 25px 0;
-}
-
-.stat {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    border-left: 5px solid #08783e;
-    box-shadow: 0 3px 12px #0000000d;
-    color: #68796e;
-}
-
-.stat strong {
-    display: block;
-    color: #12372a;
-    font-size: 25px;
-    margin-top: 12px;
-}
-
-.panel {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    margin-bottom: 22px;
-    box-shadow: 0 3px 12px #0000000d;
-    overflow-x: auto;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-}
-
-th, td {
-    padding: 13px;
-    text-align: left;
-    border-bottom: 1px solid #e8eeee;
-}
-
-th {
-    background: #eaf5ee;
-    color: #12372a;
-}
-
-tr:hover {
-    background: #f7faf8;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #738177;
-    font-size: 13px;
-}
-
-@media (max-width: 700px) {
-    header {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    nav {
-        gap: 12px;
-    }
-
-    main {
-        margin-top: 20px;
-    }
-}
+:root{--green:#08783e;--dark:#12372a;--lime:#eaf5ee;--gold:#d6b64c;--ink:#20312a}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:var(--ink);font-family:Arial,sans-serif;font-size:16px}
+header{background:var(--dark);color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:21px}.brand img{width:48px;height:48px;object-fit:contain;background:white;border-radius:50%;padding:3px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:600}
+main{max-width:1180px;margin:28px auto;padding:0 20px}.panel{background:white;border:1px solid #e1e9e3;border-radius:14px;padding:22px;margin-bottom:20px;box-shadow:0 5px 20px #173c2510}
+h1{font-size:30px;margin:0 0 8px;color:var(--dark)}h2{font-size:20px;color:var(--dark)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}.stat{background:var(--lime);border-left:5px solid var(--green);padding:18px;border-radius:10px}.stat strong{font-size:27px;display:block;margin-top:8px}
+form.inline{display:flex;gap:10px;flex-wrap:wrap;align-items:end}label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}input,select{padding:11px;border:1px solid #cbd8cf;border-radius:8px;min-width:150px;font-size:15px}button,.btn{background:var(--green);color:white;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{text-align:left;padding:12px;border-bottom:1px solid #e7ede8}th{background:#f0f6f1;color:var(--dark)}
+.alert{padding:12px;border-radius:8px;margin:12px 0}.success{background:#e4f5e9;color:#176333}.danger{background:#ffeded;color:#9b2525}
+.muted{color:#68796e}.pill{padding:4px 9px;border-radius:20px;background:#fff0cf;color:#805a00;font-size:13px}
+.login{max-width:440px;margin:7vh auto}.login .brand{justify-content:center;color:var(--dark);margin-bottom:18px}
+footer{text-align:center;padding:25px;color:#738177;font-size:13px}
+@media(max-width:700px){header{align-items:flex-start;flex-direction:column}nav{gap:10px}table{font-size:13px}th,td{padding:8px}}
