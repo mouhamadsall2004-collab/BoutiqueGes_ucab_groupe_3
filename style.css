@@ -1,0 +1,384 @@
+
+ feature/produits
+
+
+* {
+    margin: 0;
+    padding: 0;
+
+* {
+main
+    box-sizing: border-box;
+}
+
+body {
+ feature/produits
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+
+header {
+    background-color: #123c2c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+    color: #dcebe3;
+}
+
+
+nav {
+    background-color: #1d6046;
+    padding: 15px;
+    text-align: center;
+
+    margin: 0;
+    background: #f3f6f9;
+    color: #263445;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #12372a;
+    color: white;
+    padding: 16px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+ main
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+ feature/produits
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c8f7d9;
+    text-decoration: underline;
+}
+
+
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+main h2 {
+    color: #123c2c;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+main section {
+    margin-bottom: 30px;
+}
+
+main section > p {
+    color: #666;
+}
+
+
+   5. FORMULAIRE
+
+form {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+form label {
+    font-weight: bold;
+    color: #123c2c;
+    align-self: end;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1d6046;
+    box-shadow: 0 0 4px rgba(29, 96, 70, 0.25);
+}
+
+/* =====================================
+   6. BOUTONS
+===================================== */
+
+button {
+    background-color: #1d6046;
+    color: white;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #123c2c;
+    transform: translateY(-1px);
+}
+
+form button {
+    grid-column: 1 / -1;
+}
+
+/* =====================================
+   7. TABLEAU DES PRODUITS
+===================================== */
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    background-color: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+    background-color: #123c2c;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+    background-color: #f0f7f3;
+}
+
+/* =====================================
+   8. BOUTONS D'ACTION DANS LE TABLEAU
+===================================== */
+
+td button {
+    margin: 3px;
+    padding: 9px 12px;
+}
+
+td button:last-child {
+    background-color: #b83232;
+}
+
+td button:last-child:hover {
+    background-color: #8f2020;
+}
+
+/* =====================================
+   9. LIEN DE RETOUR
+===================================== */
+
+main > p a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #1d6046;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main > p a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   10. RESPONSIVE : TELEPHONE ET TABLETTE
+===================================== */
+
+@media (max-width: 700px) {
+
+    main {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: auto;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+    }
+
+    td button {
+        padding: 7px;
+        font-size: 11px;
+=======
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d6b64c;
+}
+
+main {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #12372a;
+    font-size: 30px;
+}
+
+h2 {
+    color: #12372a;
+    font-size: 20px;
+}
+
+.muted {
+    color: #788694;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.stat {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #08783e;
+    box-shadow: 0 3px 12px #0000000d;
+    color: #68796e;
+}
+
+.stat strong {
+    display: block;
+    color: #12372a;
+    font-size: 25px;
+    margin-top: 12px;
+}
+
+.panel {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px #0000000d;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e8eeee;
+}
+
+th {
+    background: #eaf5ee;
+    color: #12372a;
+}
+
+tr:hover {
+    background: #f7faf8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #738177;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    main {
+        margin-top: 20px;
+ main
+    }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BoutiqueGest | UCAB</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+ <body>
+<header><div class="brand">
+ <img src="{{ url_for('static',filename='logo_ucab.png') }}"> BoutiqueGest <small>UCAB</small>
+</div>
+<nav><a href="{{ url_for('dashboard') }}">Tableau de bord</a><a href="{{ url_for('products') }}">Produits</a>
+<a href="{{ url_for('stock') }}">Entrées stock</a>
+<a href="{{ url_for('sales') }}">Ventes</a><a href="{{ url_for('alerts') }}">Alertes</a>
+ <a href="{{ url_for('logout') }}">Déconnexion</a></nav></header>
+<main>{% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="alert {{ category }}">{{ message }}</div>{% endfor %}{% endwith %}<h1>Tableau de bord</h1>
+ <p class="muted">Vue d'ensemble de l'activité de la boutique.</p>
+ <div class="grid">{% for label,value in [('Produits',stats.products),('Unités en stock',stats.units),('Ventes enregistrées',stats.sales),('Chiffre d’affaires',"{:,.0f} FCFA".format(stats.revenue)),('Alertes de stock',stats.alerts)] %}<div class="stat">{{ label }}<strong>{{ value }}</strong>
+ </div>{% endfor %}</div><section class="panel"><h2>Alertes à traiter</h2>{% if low %}<table><tr><th>Référence</th><th>Produit</th><th>Stock</th><th>Seuil</th></tr>{% for p in low %}<tr><td>{{p.sku}}</td><td>{{p.name}}</td><td>{{p.quantity}}</td>
+<td>{{p.min_quantity}}</td></tr>{% endfor %}</table>{% else %}<p>Aucune alerte.</p>{% endif %}</section><section class="panel">
+ <h2>Dernières ventes</h2>
+<table><tr><th>N°</th>
+ <th>Date</th
+ ><th>Lignes</th>
+<th>Total</th>
+ </tr>{% for s in recent %}<tr>
+ <td>#{{s.id}}</td>
+  <td>{{s.created_at}}</td><td>{{s.lines}}</td><td>{{"{:,.0f}".format(s.total)}} FCFA</td></tr>{% else %}<tr><td colspan="4">Aucune vente enregistrée.</td></tr>{% endfor %}</table></section></main><footer>Université Cheikh Ahmadou Bamba — Licence 3 Informatique de Gestion · BoutiqueGest</footer>
+    </body>
+     </html>
