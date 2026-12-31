@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestion des produits - BoutiqueGest UCAB</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>BoutiqueGest UCAB</h1>
+        <p>Application de gestion commerciale</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="../index.html">Tableau de bord</a>
+        <a href="produits.html">Produits</a>
+    </nav>
+
+    <main>
+
+        <!-- Titre de la page -->
+        <section>
+            <h2>Gestion des produits</h2>
+            <p>Ajouter, consulter, modifier et supprimer les produits.</p>
+        </section>
+
+        <!-- Formulaire d'ajout -->
+        <section>
+            <h2>Ajouter un nouveau produit</h2>
+
+            <form id="formProduit">
+
+                <label for="nom">Nom du produit</label>
+                <input
+                    type="text"
+                    id="nom"
+                    placeholder="Exemple : Riz local"
+                    required
+                >
+
+                <label for="achat">Prix d'achat (FCFA)</label>
+                <input
+                    type="number"
+                    id="achat"
+                    placeholder="Prix d'achat"
+                    min="0"
+                    required
+                >
+
+                <label for="vente">Prix de vente (FCFA)</label>
+                <input
+                    type="number"
+                    id="vente"
+                    placeholder="Prix de vente"
+                    min="0"
+                    required
+                >
+
+                <label for="quantite">Quantité en stock</label>
+                <input
+                    type="number"
+                    id="quantite"
+                    placeholder="Quantité disponible"
+                    min="0"
+                    step="1"
+                    required
+                >
+
+                <button type="submit">
+                    Ajouter le produit
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Liste des produits -->
+        <section>
+
+            <h2>Liste des produits enregistrés</h2>
+
+            <div>
+                <table width="100%">
+
+                    <thead>
+                        <tr>
+                            <th>Nom du produit</th>
+                            <th>Prix d'achat</th>
+                            <th>Prix de vente</th>
+                            <th>Quantité</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listeProduits">
+                        <!-- Les produits seront affichés ici par JavaScript -->
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Retour -->
+        <p>
+            <a href="../index.html">Retour au tableau de bord</a>
+        </p>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
