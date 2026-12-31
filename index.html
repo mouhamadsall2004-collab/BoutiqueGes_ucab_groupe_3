@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ feature/produits
 
     <title>Gestion des produits - BoutiqueGest UCAB</title>
 
@@ -117,6 +118,119 @@
 
     <!-- JavaScript -->
     <script src="../js/script.js"></script>
+
+    <title>Dashboard | BoutiqueGest</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="{{ url_for('static', filename='logo_ucab.png') }}" alt="Logo UCAB">
+        <span>BoutiqueGest</span>
+    </div>
+
+    <nav>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('products') }}">Produits</a>
+        <a href="{{ url_for('stock') }}">Stock</a>
+        <a href="{{ url_for('sales') }}">Ventes</a>
+        <a href="{{ url_for('alerts') }}">Alertes</a>
+        <a href="{{ url_for('logout') }}">Déconnexion</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Tableau de bord</h1>
+    <p class="muted">
+        Bienvenue {{ session.get('username', 'Utilisateur') }} !
+        Voici la situation actuelle de votre boutique.
+    </p>
+
+    <div class="grid">
+        <div class="stat">
+            Produits enregistrés
+            <strong>{{ stats.products }}</strong>
+        </div>
+
+        <div class="stat">
+            Unités en stock
+            <strong>{{ stats.units }}</strong>
+        </div>
+
+        <div class="stat">
+            Ventes effectuées
+            <strong>{{ stats.sales }}</strong>
+        </div>
+
+        <div class="stat">
+            Chiffre d'affaires
+            <strong>{{ "{:,.0f}".format(stats.revenue) }} FCFA</strong>
+        </div>
+
+        <div class="stat">
+            Alertes de stock
+            <strong>{{ stats.alerts }}</strong>
+        </div>
+    </div>
+
+    <section class="panel">
+        <h2>Produits à réapprovisionner</h2>
+
+        {% if low %}
+        <table>
+            <tr>
+                <th>Référence</th>
+                <th>Produit</th>
+                <th>Quantité</th>
+                <th>Seuil minimum</th>
+            </tr>
+
+            {% for p in low %}
+            <tr>
+                <td>{{ p.sku }}</td>
+                <td>{{ p.name }}</td>
+                <td>{{ p.quantity }}</td>
+                <td>{{ p.min_quantity }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p>Aucun produit en stock faible.</p>
+        {% endif %}
+    </section>
+
+    <section class="panel">
+        <h2>Les dernières ventes</h2>
+
+        <table>
+            <tr>
+                <th>Numéro</th>
+                <th>Date</th>
+                <th>Articles</th>
+                <th>Montant</th>
+            </tr>
+
+            {% for s in recent %}
+            <tr>
+                <td>#{{ s.id }}</td>
+                <td>{{ s.created_at }}</td>
+                <td>{{ s.lines }}</td>
+                <td>{{ "{:,.0f}".format(s.total) }} FCFA</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="4">Aucune vente enregistrée.</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </section>
+</main>
+
+<footer>
+    © 2026 Université Cheikh Ahmadou Bamba - BoutiqueGest
+</footer>
+ main
 
 </body>
 </html>
