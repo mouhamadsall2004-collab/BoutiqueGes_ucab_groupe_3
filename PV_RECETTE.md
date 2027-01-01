@@ -1,6 +1,6 @@
 # Procès-verbal de recette — Groupe 3 — BoutiqueGest, version candidate v1.0
 
-- Date de la recette du groupe : ____/____/______
+- Date de la recette du groupe : 29/12/2026
 - Environnement : poste de développement, Python, Flask, SQLite
 - Cas exécutés : 10 (T01 à T10) — réussis : 10, échoués : 0
 - Tests unitaires : 2 réussis sur 2
@@ -14,7 +14,7 @@ Les parcours nominaux et les refus prévus fonctionnent. Réserves : corriger BU
 |---|---|
 | Cheikhouna Ndiaye | |
 | Nianga Sall | |
-| Amadou Gueye | |
+| Amadou Gueye |Lu et approuve le 29/12/2026 |
 | Abdourahman Dia | |
 | Babou Sarr | |
 | Ouseynou Sow | |
